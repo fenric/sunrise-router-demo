@@ -1,0 +1,21 @@
+{
+    "name": "fenric/sunrise-router-demo",
+    "type": "project",
+    "require": {
+        "php": ">=8.4",
+        "sunrise/http-router": "^3.1",
+        "sunrise/http-message": "^3.7"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anatolii Nekhai",
+            "email": "afenric@gmail.com"
+        }
+    ]
+}
